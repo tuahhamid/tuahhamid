@@ -8,7 +8,7 @@ I trained as a civil engineer, started out modeling in BIM, and now build the to
 
 Most of my work sits where BIM meets software: Revit automation, model validation, reporting, and getting AI into day-to-day engineering. The question I care about has moved from "how do I automate this task?" to "how do I deploy this to users?"
 
-I post about BIM in Malaysia as **Buruh Hybrid**, and I teach kids Scratch and micro:bit robotics part-time.
+I post about BIM in Malaysia as **Buruh Hybrid**, and I teach kids Scratch, MIT App Inventor and micro:bit robotics part-time.
 
 ## What I've built
 
@@ -39,10 +39,10 @@ I post about BIM in Malaysia as **Buruh Hybrid**, and I teach kids Scratch and m
 ## What I'm learning
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,azure" alt="C#, .NET, Azure" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet" alt="C#, .NET" />
 </p>
 
-C# and Revit add-ins first, then Azure and ASP.NET. I'm also exploring Microsoft Fabric and BIM 2.0 tools like Speckle, Hypar and Motif, and building a micro:bit digital twin in the APS Viewer.
+C# and .NET for now. I'm also exploring BIM 2.0 tools like Speckle, Hypar and Motif, and building a micro:bit digital twin in the APS Viewer.
 
 ## Find me
 
